@@ -1,0 +1,18 @@
+# 构建产物
+dist/
+build/
+out/
+*.class
+*.jar
+*.exe
+jre/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+*.log
